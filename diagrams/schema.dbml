@@ -1,0 +1,123 @@
+// ============================================================
+// Schéma BDD — Statistiques de courses hippiques PMU
+// Auteurs : Alexis DULAC, Amaury MALISOVA — EPSI Bachelor 3
+// Outil   : https://dbdiagram.io
+// ============================================================
+
+Table tracks {
+  id         integer  [pk, increment, note: "Clé primaire auto"]
+  code       text     [unique, not null, note: "Code hippodrome PMU (ex: VIE, CHT)"]
+  name       text     [not null, note: "Nom complet normalisé"]
+  city       text     [note: "Ville (enrichie via Wikipedia)"]
+  country    text     [default: "FR", note: "Code pays ISO"]
+  created_at text     [note: "Horodatage d'insertion"]
+
+  Note: "Hippodromes — alimentés par l'API PMU, enrichis via Wikipedia"
+}
+
+Table meetings {
+  id             integer [pk, increment]
+  date           text    [not null, note: "Format YYYY-MM-DD"]
+  track_id       integer [ref: > tracks.id, note: "Hippodrome de la réunion"]
+  meeting_number integer [not null, note: "Numéro officiel de réunion (R1, R2, …)"]
+  meeting_label  text    [note: "Libellé de la réunion"]
+
+  indexes {
+    (date, meeting_number) [unique]
+  }
+
+  Note: "Réunions — regroupement de courses sur une même journée/hippodrome"
+}
+
+Table races {
+  id          integer [pk, increment]
+  meeting_id  integer [ref: > meetings.id]
+  race_number integer [not null, note: "Numéro de course dans la réunion (C1, C2, …)"]
+  name        text    [note: "Intitulé de la course (Prix de…)"]
+  start_time  text    [note: "Heure de départ HH:MM"]
+  distance    integer [note: "Distance en mètres"]
+  discipline  text    [note: "Trot attelé / Trot monté / Plat / Obstacle"]
+  ground_type text    [note: "État de la piste (Bon, Lourd, …)"]
+  prize_pool  real    [note: "Dotation totale en euros"]
+  conditions  text    [note: "Conditions d'engagement (âge, sex, poids)"]
+
+  indexes {
+    (meeting_id, race_number) [unique]
+  }
+
+  Note: "Courses individuelles"
+}
+
+Table horses {
+  id          integer [pk, increment]
+  name        text    [unique, not null, note: "Nom normalisé en majuscules"]
+  age         integer [note: "Âge en années"]
+  sex         text    [note: "Mâle / Femelle / Hongre"]
+  breed       text    [note: "Race (Trotteur Français, PSI, …)"]
+  nationality text    [default: "FR"]
+  coat_color  text    [note: "Robe (Bai, Alezan, Gris, …)"]
+
+  Note: "Chevaux participants"
+}
+
+Table jockeys {
+  id          integer [pk, increment]
+  name        text    [unique, not null]
+  nationality text    [default: "FR"]
+
+  Note: "Jockeys (galop/obstacle) et Drivers (trot)"
+}
+
+Table trainers {
+  id          integer [pk, increment]
+  name        text    [unique, not null]
+  nationality text    [default: "FR"]
+
+  Note: "Entraîneurs"
+}
+
+Table owners {
+  id   integer [pk, increment]
+  name text    [unique, not null]
+
+  Note: "Propriétaires de chevaux"
+}
+
+Table participations {
+  id                 integer [pk, increment]
+  race_id            integer [ref: > races.id]
+  horse_id           integer [ref: > horses.id]
+  jockey_id          integer [ref: > jockeys.id]
+  trainer_id         integer [ref: > trainers.id]
+  owner_id           integer [ref: > owners.id]
+  post_number        integer [note: "Numéro de partant"]
+  draw               integer [note: "Numéro de corde/box"]
+  weight             real    [note: "Poids en kg"]
+  handicap           real    [note: "Distance de handicap"]
+  odds_simple        real    [note: "Cote simple gagnant à l'engagement"]
+  final_position     integer [note: "NULL si course non encore courue"]
+  finish_time        text    [note: "Temps réalisé"]
+  distance_to_winner text    [note: "Écart au gagnant"]
+  is_non_runner      integer [default: 0, note: "0 = partant, 1 = non-partant"]
+  music              text    [note: "Forme récente : suite des positions (ex: 1p 2p 3p)"]
+
+  indexes {
+    (race_id, post_number) [unique]
+  }
+
+  Note: "Engagement d'un cheval dans une course + résultat si disponible"
+}
+
+Table hippodromes_osm {
+  id          integer [pk, increment]
+  nom         text    [unique, not null, note: "Nom normalisé depuis OpenStreetMap"]
+  ville       text
+  departement text    [note: "2 premiers chiffres du code postal OSM"]
+  latitude    real    [note: "Coordonnée GPS — latitude WGS84"]
+  longitude   real    [note: "Coordonnée GPS — longitude WGS84"]
+  osm_type    text    [note: "node / way / relation"]
+  osm_id      text    [note: "Identifiant OpenStreetMap"]
+  website     text
+
+  Note: "Source secondaire — API Overpass/OpenStreetMap (jointure avec tracks via le nom)"
+}

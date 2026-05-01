@@ -1,0 +1,424 @@
+18:20:18  INFO      ============================================================
+18:20:18  INFO        Pipeline ETL — Statistiques de courses hippiques PMU
+18:20:18  INFO        Auteurs : Alexis DULAC, Amaury MALISOVA — EPSI B3
+18:20:18  INFO      ============================================================
+18:20:18  INFO      
+18:20:18  INFO      ─── PHASE 1 : EXTRACTION ───────────────────────────────────
+18:20:18  INFO      [1/2] API PMU  — récupération des 7 derniers jours
+18:20:18  INFO      Extraction PMU : 01/05/2026
+18:21:08  INFO      Extraction PMU : 30/04/2026
+18:21:49  ERROR     Erreur inattendue (JSONDecodeError) : https://online.turfinfo.api.pmu.fr/rest/client/1/programme/30042026/R5/C6/rapports-definitifs — Expecting value: line 1 column 1 (char 0)
+18:21:51  ERROR     Erreur inattendue (JSONDecodeError) : https://online.turfinfo.api.pmu.fr/rest/client/1/programme/30042026/R5/C7/rapports-definitifs — Expecting value: line 1 column 1 (char 0)
+18:21:52  ERROR     Erreur inattendue (JSONDecodeError) : https://online.turfinfo.api.pmu.fr/rest/client/1/programme/30042026/R6/C1/rapports-definitifs — Expecting value: line 1 column 1 (char 0)
+18:21:53  ERROR     Erreur inattendue (JSONDecodeError) : https://online.turfinfo.api.pmu.fr/rest/client/1/programme/30042026/R6/C2/rapports-definitifs — Expecting value: line 1 column 1 (char 0)
+18:21:54  ERROR     Erreur inattendue (JSONDecodeError) : https://online.turfinfo.api.pmu.fr/rest/client/1/programme/30042026/R6/C3/rapports-definitifs — Expecting value: line 1 column 1 (char 0)
+18:21:56  ERROR     Erreur inattendue (JSONDecodeError) : https://online.turfinfo.api.pmu.fr/rest/client/1/programme/30042026/R6/C4/rapports-definitifs — Expecting value: line 1 column 1 (char 0)
+18:21:57  ERROR     Erreur inattendue (JSONDecodeError) : https://online.turfinfo.api.pmu.fr/rest/client/1/programme/30042026/R6/C5/rapports-definitifs — Expecting value: line 1 column 1 (char 0)
+18:21:58  ERROR     Erreur inattendue (JSONDecodeError) : https://online.turfinfo.api.pmu.fr/rest/client/1/programme/30042026/R6/C6/rapports-definitifs — Expecting value: line 1 column 1 (char 0)
+18:21:59  ERROR     Erreur inattendue (JSONDecodeError) : https://online.turfinfo.api.pmu.fr/rest/client/1/programme/30042026/R6/C7/rapports-definitifs — Expecting value: line 1 column 1 (char 0)
+18:22:01  ERROR     Erreur inattendue (JSONDecodeError) : https://online.turfinfo.api.pmu.fr/rest/client/1/programme/30042026/R6/C8/rapports-definitifs — Expecting value: line 1 column 1 (char 0)
+18:22:02  ERROR     Erreur inattendue (JSONDecodeError) : https://online.turfinfo.api.pmu.fr/rest/client/1/programme/30042026/R7/C5/rapports-definitifs — Expecting value: line 1 column 1 (char 0)
+18:22:03  ERROR     Erreur inattendue (JSONDecodeError) : https://online.turfinfo.api.pmu.fr/rest/client/1/programme/30042026/R7/C7/rapports-definitifs — Expecting value: line 1 column 1 (char 0)
+18:22:04  ERROR     Erreur inattendue (JSONDecodeError) : https://online.turfinfo.api.pmu.fr/rest/client/1/programme/30042026/R7/C8/rapports-definitifs — Expecting value: line 1 column 1 (char 0)
+18:22:06  ERROR     Erreur inattendue (JSONDecodeError) : https://online.turfinfo.api.pmu.fr/rest/client/1/programme/30042026/R7/C9/rapports-definitifs — Expecting value: line 1 column 1 (char 0)
+18:22:07  ERROR     Erreur inattendue (JSONDecodeError) : https://online.turfinfo.api.pmu.fr/rest/client/1/programme/30042026/R7/C10/rapports-definitifs — Expecting value: line 1 column 1 (char 0)
+18:22:08  ERROR     Erreur inattendue (JSONDecodeError) : https://online.turfinfo.api.pmu.fr/rest/client/1/programme/30042026/R7/C11/rapports-definitifs — Expecting value: line 1 column 1 (char 0)
+18:22:09  ERROR     Erreur inattendue (JSONDecodeError) : https://online.turfinfo.api.pmu.fr/rest/client/1/programme/30042026/R7/C12/rapports-definitifs — Expecting value: line 1 column 1 (char 0)
+18:22:09  INFO      Extraction PMU : 29/04/2026
+18:22:22  INFO      ============================================================
+18:22:22  INFO        Pipeline ETL — Statistiques de courses hippiques PMU
+18:22:22  INFO        Auteurs : Alexis DULAC, Amaury MALISOVA — EPSI B3
+18:22:22  INFO      ============================================================
+18:22:22  INFO      
+18:22:22  INFO      ─── PHASE 1 : EXTRACTION ───────────────────────────────────
+18:22:22  INFO      [1/2] API PMU  — récupération des 7 derniers jours
+18:22:22  INFO      Extraction PMU : 01/05/2026
+18:22:58  ERROR     Erreur inattendue (JSONDecodeError) : https://online.turfinfo.api.pmu.fr/rest/client/1/programme/29042026/R5/C7/rapports-definitifs — Expecting value: line 1 column 1 (char 0)
+18:23:00  ERROR     Erreur inattendue (JSONDecodeError) : https://online.turfinfo.api.pmu.fr/rest/client/1/programme/29042026/R6/C4/rapports-definitifs — Expecting value: line 1 column 1 (char 0)
+18:23:01  ERROR     Erreur inattendue (JSONDecodeError) : https://online.turfinfo.api.pmu.fr/rest/client/1/programme/29042026/R6/C7/rapports-definitifs — Expecting value: line 1 column 1 (char 0)
+18:23:11  INFO      Extraction PMU : 30/04/2026
+18:23:13  ERROR     Erreur inattendue (JSONDecodeError) : https://online.turfinfo.api.pmu.fr/rest/client/1/programme/29042026/R8/C1/rapports-definitifs — Expecting value: line 1 column 1 (char 0)
+18:23:15  ERROR     Erreur inattendue (JSONDecodeError) : https://online.turfinfo.api.pmu.fr/rest/client/1/programme/29042026/R8/C2/rapports-definitifs — Expecting value: line 1 column 1 (char 0)
+18:23:16  ERROR     Erreur inattendue (JSONDecodeError) : https://online.turfinfo.api.pmu.fr/rest/client/1/programme/29042026/R8/C3/rapports-definitifs — Expecting value: line 1 column 1 (char 0)
+18:23:17  ERROR     Erreur inattendue (JSONDecodeError) : https://online.turfinfo.api.pmu.fr/rest/client/1/programme/29042026/R8/C4/rapports-definitifs — Expecting value: line 1 column 1 (char 0)
+18:23:18  ERROR     Erreur inattendue (JSONDecodeError) : https://online.turfinfo.api.pmu.fr/rest/client/1/programme/29042026/R8/C5/rapports-definitifs — Expecting value: line 1 column 1 (char 0)
+18:23:20  ERROR     Erreur inattendue (JSONDecodeError) : https://online.turfinfo.api.pmu.fr/rest/client/1/programme/29042026/R8/C6/rapports-definitifs — Expecting value: line 1 column 1 (char 0)
+18:23:21  ERROR     Erreur inattendue (JSONDecodeError) : https://online.turfinfo.api.pmu.fr/rest/client/1/programme/29042026/R8/C7/rapports-definitifs — Expecting value: line 1 column 1 (char 0)
+18:23:22  ERROR     Erreur inattendue (JSONDecodeError) : https://online.turfinfo.api.pmu.fr/rest/client/1/programme/29042026/R8/C8/rapports-definitifs — Expecting value: line 1 column 1 (char 0)
+18:23:23  ERROR     Erreur inattendue (JSONDecodeError) : https://online.turfinfo.api.pmu.fr/rest/client/1/programme/29042026/R8/C9/rapports-definitifs — Expecting value: line 1 column 1 (char 0)
+18:23:25  ERROR     Erreur inattendue (JSONDecodeError) : https://online.turfinfo.api.pmu.fr/rest/client/1/programme/29042026/R8/C10/rapports-definitifs — Expecting value: line 1 column 1 (char 0)
+18:23:26  ERROR     Erreur inattendue (JSONDecodeError) : https://online.turfinfo.api.pmu.fr/rest/client/1/programme/29042026/R9/C6/rapports-definitifs — Expecting value: line 1 column 1 (char 0)
+18:23:27  ERROR     Erreur inattendue (JSONDecodeError) : https://online.turfinfo.api.pmu.fr/rest/client/1/programme/29042026/R9/C7/rapports-definitifs — Expecting value: line 1 column 1 (char 0)
+18:23:28  ERROR     Erreur inattendue (JSONDecodeError) : https://online.turfinfo.api.pmu.fr/rest/client/1/programme/29042026/R9/C8/rapports-definitifs — Expecting value: line 1 column 1 (char 0)
+18:23:29  ERROR     Erreur inattendue (JSONDecodeError) : https://online.turfinfo.api.pmu.fr/rest/client/1/programme/29042026/R9/C9/rapports-definitifs — Expecting value: line 1 column 1 (char 0)
+18:23:38  INFO      Extraction PMU : 28/04/2026
+18:23:53  ERROR     Erreur inattendue (JSONDecodeError) : https://online.turfinfo.api.pmu.fr/rest/client/1/programme/30042026/R5/C6/rapports-definitifs — Expecting value: line 1 column 1 (char 0)
+18:23:54  ERROR     Erreur inattendue (JSONDecodeError) : https://online.turfinfo.api.pmu.fr/rest/client/1/programme/30042026/R5/C7/rapports-definitifs — Expecting value: line 1 column 1 (char 0)
+18:23:55  ERROR     Erreur inattendue (JSONDecodeError) : https://online.turfinfo.api.pmu.fr/rest/client/1/programme/30042026/R6/C1/rapports-definitifs — Expecting value: line 1 column 1 (char 0)
+18:23:56  ERROR     Erreur inattendue (JSONDecodeError) : https://online.turfinfo.api.pmu.fr/rest/client/1/programme/30042026/R6/C2/rapports-definitifs — Expecting value: line 1 column 1 (char 0)
+18:23:58  ERROR     Erreur inattendue (JSONDecodeError) : https://online.turfinfo.api.pmu.fr/rest/client/1/programme/30042026/R6/C3/rapports-definitifs — Expecting value: line 1 column 1 (char 0)
+18:23:59  ERROR     Erreur inattendue (JSONDecodeError) : https://online.turfinfo.api.pmu.fr/rest/client/1/programme/30042026/R6/C4/rapports-definitifs — Expecting value: line 1 column 1 (char 0)
+18:24:00  ERROR     Erreur inattendue (JSONDecodeError) : https://online.turfinfo.api.pmu.fr/rest/client/1/programme/30042026/R6/C5/rapports-definitifs — Expecting value: line 1 column 1 (char 0)
+18:26:08  ERROR     Erreur inattendue (JSONDecodeError) : https://online.turfinfo.api.pmu.fr/rest/client/1/programme/30042026/R6/C6/rapports-definitifs — Expecting value: line 1 column 1 (char 0)
+18:26:10  ERROR     Erreur inattendue (JSONDecodeError) : https://online.turfinfo.api.pmu.fr/rest/client/1/programme/30042026/R6/C7/rapports-definitifs — Expecting value: line 1 column 1 (char 0)
+18:26:11  ERROR     Erreur inattendue (JSONDecodeError) : https://online.turfinfo.api.pmu.fr/rest/client/1/programme/30042026/R6/C8/rapports-definitifs — Expecting value: line 1 column 1 (char 0)
+18:26:13  ERROR     Erreur inattendue (JSONDecodeError) : https://online.turfinfo.api.pmu.fr/rest/client/1/programme/30042026/R7/C5/rapports-definitifs — Expecting value: line 1 column 1 (char 0)
+18:26:14  ERROR     Erreur inattendue (JSONDecodeError) : https://online.turfinfo.api.pmu.fr/rest/client/1/programme/30042026/R7/C7/rapports-definitifs — Expecting value: line 1 column 1 (char 0)
+18:26:16  ERROR     Erreur inattendue (JSONDecodeError) : https://online.turfinfo.api.pmu.fr/rest/client/1/programme/30042026/R7/C8/rapports-definitifs — Expecting value: line 1 column 1 (char 0)
+18:26:17  ERROR     Erreur inattendue (JSONDecodeError) : https://online.turfinfo.api.pmu.fr/rest/client/1/programme/30042026/R7/C9/rapports-definitifs — Expecting value: line 1 column 1 (char 0)
+18:26:18  ERROR     Erreur inattendue (JSONDecodeError) : https://online.turfinfo.api.pmu.fr/rest/client/1/programme/30042026/R7/C10/rapports-definitifs — Expecting value: line 1 column 1 (char 0)
+18:26:20  ERROR     Erreur inattendue (JSONDecodeError) : https://online.turfinfo.api.pmu.fr/rest/client/1/programme/30042026/R7/C11/rapports-definitifs — Expecting value: line 1 column 1 (char 0)
+18:26:21  ERROR     Erreur inattendue (JSONDecodeError) : https://online.turfinfo.api.pmu.fr/rest/client/1/programme/30042026/R7/C12/rapports-definitifs — Expecting value: line 1 column 1 (char 0)
+18:26:21  INFO      Extraction PMU : 29/04/2026
+18:26:34  ERROR     Erreur inattendue (JSONDecodeError) : https://online.turfinfo.api.pmu.fr/rest/client/1/programme/28042026/R5/C6/rapports-definitifs — Expecting value: line 1 column 1 (char 0)
+18:26:35  ERROR     Erreur inattendue (JSONDecodeError) : https://online.turfinfo.api.pmu.fr/rest/client/1/programme/28042026/R5/C7/rapports-definitifs — Expecting value: line 1 column 1 (char 0)
+18:26:37  ERROR     Erreur inattendue (JSONDecodeError) : https://online.turfinfo.api.pmu.fr/rest/client/1/programme/28042026/R5/C8/rapports-definitifs — Expecting value: line 1 column 1 (char 0)
+18:26:38  ERROR     Erreur inattendue (JSONDecodeError) : https://online.turfinfo.api.pmu.fr/rest/client/1/programme/28042026/R6/C4/rapports-definitifs — Expecting value: line 1 column 1 (char 0)
+18:26:39  ERROR     Erreur inattendue (JSONDecodeError) : https://online.turfinfo.api.pmu.fr/rest/client/1/programme/28042026/R6/C5/rapports-definitifs — Expecting value: line 1 column 1 (char 0)
+18:26:41  ERROR     Erreur inattendue (JSONDecodeError) : https://online.turfinfo.api.pmu.fr/rest/client/1/programme/28042026/R6/C7/rapports-definitifs — Expecting value: line 1 column 1 (char 0)
+18:26:42  ERROR     Erreur inattendue (JSONDecodeError) : https://online.turfinfo.api.pmu.fr/rest/client/1/programme/28042026/R7/C1/rapports-definitifs — Expecting value: line 1 column 1 (char 0)
+18:26:43  ERROR     Erreur inattendue (JSONDecodeError) : https://online.turfinfo.api.pmu.fr/rest/client/1/programme/28042026/R7/C2/rapports-definitifs — Expecting value: line 1 column 1 (char 0)
+18:26:45  ERROR     Erreur inattendue (JSONDecodeError) : https://online.turfinfo.api.pmu.fr/rest/client/1/programme/28042026/R7/C3/rapports-definitifs — Expecting value: line 1 column 1 (char 0)
+18:26:46  ERROR     Erreur inattendue (JSONDecodeError) : https://online.turfinfo.api.pmu.fr/rest/client/1/programme/28042026/R7/C4/rapports-definitifs — Expecting value: line 1 column 1 (char 0)
+18:26:47  ERROR     Erreur inattendue (JSONDecodeError) : https://online.turfinfo.api.pmu.fr/rest/client/1/programme/28042026/R7/C5/rapports-definitifs — Expecting value: line 1 column 1 (char 0)
+18:26:49  ERROR     Erreur inattendue (JSONDecodeError) : https://online.turfinfo.api.pmu.fr/rest/client/1/programme/28042026/R7/C6/rapports-definitifs — Expecting value: line 1 column 1 (char 0)
+18:26:49  INFO      Extraction PMU : 27/04/2026
+18:27:10  ERROR     Erreur inattendue (JSONDecodeError) : https://online.turfinfo.api.pmu.fr/rest/client/1/programme/29042026/R5/C7/rapports-definitifs — Expecting value: line 1 column 1 (char 0)
+18:27:12  ERROR     Erreur inattendue (JSONDecodeError) : https://online.turfinfo.api.pmu.fr/rest/client/1/programme/29042026/R6/C4/rapports-definitifs — Expecting value: line 1 column 1 (char 0)
+18:27:13  ERROR     Erreur inattendue (JSONDecodeError) : https://online.turfinfo.api.pmu.fr/rest/client/1/programme/29042026/R6/C7/rapports-definitifs — Expecting value: line 1 column 1 (char 0)
+18:27:26  ERROR     Erreur inattendue (JSONDecodeError) : https://online.turfinfo.api.pmu.fr/rest/client/1/programme/29042026/R8/C1/rapports-definitifs — Expecting value: line 1 column 1 (char 0)
+18:27:28  ERROR     Erreur inattendue (JSONDecodeError) : https://online.turfinfo.api.pmu.fr/rest/client/1/programme/29042026/R8/C2/rapports-definitifs — Expecting value: line 1 column 1 (char 0)
+18:27:29  ERROR     Erreur inattendue (JSONDecodeError) : https://online.turfinfo.api.pmu.fr/rest/client/1/programme/29042026/R8/C3/rapports-definitifs — Expecting value: line 1 column 1 (char 0)
+18:27:30  ERROR     Erreur inattendue (JSONDecodeError) : https://online.turfinfo.api.pmu.fr/rest/client/1/programme/29042026/R8/C4/rapports-definitifs — Expecting value: line 1 column 1 (char 0)
+18:27:31  ERROR     Erreur inattendue (JSONDecodeError) : https://online.turfinfo.api.pmu.fr/rest/client/1/programme/29042026/R8/C5/rapports-definitifs — Expecting value: line 1 column 1 (char 0)
+18:27:33  ERROR     Erreur inattendue (JSONDecodeError) : https://online.turfinfo.api.pmu.fr/rest/client/1/programme/29042026/R8/C6/rapports-definitifs — Expecting value: line 1 column 1 (char 0)
+18:27:34  ERROR     Erreur inattendue (JSONDecodeError) : https://online.turfinfo.api.pmu.fr/rest/client/1/programme/29042026/R8/C7/rapports-definitifs — Expecting value: line 1 column 1 (char 0)
+18:27:35  ERROR     Erreur inattendue (JSONDecodeError) : https://online.turfinfo.api.pmu.fr/rest/client/1/programme/29042026/R8/C8/rapports-definitifs — Expecting value: line 1 column 1 (char 0)
+18:27:37  ERROR     Erreur inattendue (JSONDecodeError) : https://online.turfinfo.api.pmu.fr/rest/client/1/programme/27042026/R5/C4/rapports-definitifs — Expecting value: line 1 column 1 (char 0)
+18:27:37  ERROR     Erreur inattendue (JSONDecodeError) : https://online.turfinfo.api.pmu.fr/rest/client/1/programme/29042026/R8/C9/rapports-definitifs — Expecting value: line 1 column 1 (char 0)
+18:27:38  ERROR     Erreur inattendue (JSONDecodeError) : https://online.turfinfo.api.pmu.fr/rest/client/1/programme/27042026/R5/C5/rapports-definitifs — Expecting value: line 1 column 1 (char 0)
+18:27:38  ERROR     Erreur inattendue (JSONDecodeError) : https://online.turfinfo.api.pmu.fr/rest/client/1/programme/29042026/R8/C10/rapports-definitifs — Expecting value: line 1 column 1 (char 0)
+18:27:39  ERROR     Erreur inattendue (JSONDecodeError) : https://online.turfinfo.api.pmu.fr/rest/client/1/programme/27042026/R5/C6/rapports-definitifs — Expecting value: line 1 column 1 (char 0)
+18:27:39  ERROR     Erreur inattendue (JSONDecodeError) : https://online.turfinfo.api.pmu.fr/rest/client/1/programme/29042026/R9/C6/rapports-definitifs — Expecting value: line 1 column 1 (char 0)
+18:27:41  ERROR     Erreur inattendue (JSONDecodeError) : https://online.turfinfo.api.pmu.fr/rest/client/1/programme/27042026/R5/C7/rapports-definitifs — Expecting value: line 1 column 1 (char 0)
+18:27:41  ERROR     Erreur inattendue (JSONDecodeError) : https://online.turfinfo.api.pmu.fr/rest/client/1/programme/29042026/R9/C7/rapports-definitifs — Expecting value: line 1 column 1 (char 0)
+18:27:42  ERROR     Erreur inattendue (JSONDecodeError) : https://online.turfinfo.api.pmu.fr/rest/client/1/programme/27042026/R5/C8/rapports-definitifs — Expecting value: line 1 column 1 (char 0)
+18:27:42  ERROR     Erreur inattendue (JSONDecodeError) : https://online.turfinfo.api.pmu.fr/rest/client/1/programme/29042026/R9/C8/rapports-definitifs — Expecting value: line 1 column 1 (char 0)
+18:27:43  ERROR     Erreur inattendue (JSONDecodeError) : https://online.turfinfo.api.pmu.fr/rest/client/1/programme/27042026/R6/C1/rapports-definitifs — Expecting value: line 1 column 1 (char 0)
+18:27:43  ERROR     Erreur inattendue (JSONDecodeError) : https://online.turfinfo.api.pmu.fr/rest/client/1/programme/29042026/R9/C9/rapports-definitifs — Expecting value: line 1 column 1 (char 0)
+18:27:45  ERROR     Erreur inattendue (JSONDecodeError) : https://online.turfinfo.api.pmu.fr/rest/client/1/programme/27042026/R6/C2/rapports-definitifs — Expecting value: line 1 column 1 (char 0)
+18:27:46  ERROR     Erreur inattendue (JSONDecodeError) : https://online.turfinfo.api.pmu.fr/rest/client/1/programme/27042026/R6/C3/rapports-definitifs — Expecting value: line 1 column 1 (char 0)
+18:27:47  ERROR     Erreur inattendue (JSONDecodeError) : https://online.turfinfo.api.pmu.fr/rest/client/1/programme/27042026/R6/C4/rapports-definitifs — Expecting value: line 1 column 1 (char 0)
+18:27:53  INFO      Extraction PMU : 28/04/2026
+18:27:58  INFO      Extraction PMU : 26/04/2026
+18:28:42  ERROR     Erreur inattendue (JSONDecodeError) : https://online.turfinfo.api.pmu.fr/rest/client/1/programme/28042026/R5/C6/rapports-definitifs — Expecting value: line 1 column 1 (char 0)
+18:28:43  ERROR     Erreur inattendue (JSONDecodeError) : https://online.turfinfo.api.pmu.fr/rest/client/1/programme/28042026/R5/C7/rapports-definitifs — Expecting value: line 1 column 1 (char 0)
+18:28:44  ERROR     Erreur inattendue (JSONDecodeError) : https://online.turfinfo.api.pmu.fr/rest/client/1/programme/28042026/R5/C8/rapports-definitifs — Expecting value: line 1 column 1 (char 0)
+18:28:46  ERROR     Erreur inattendue (JSONDecodeError) : https://online.turfinfo.api.pmu.fr/rest/client/1/programme/28042026/R6/C4/rapports-definitifs — Expecting value: line 1 column 1 (char 0)
+18:28:47  ERROR     Erreur inattendue (JSONDecodeError) : https://online.turfinfo.api.pmu.fr/rest/client/1/programme/28042026/R6/C5/rapports-definitifs — Expecting value: line 1 column 1 (char 0)
+18:28:48  ERROR     Erreur inattendue (JSONDecodeError) : https://online.turfinfo.api.pmu.fr/rest/client/1/programme/28042026/R6/C7/rapports-definitifs — Expecting value: line 1 column 1 (char 0)
+18:28:50  ERROR     Erreur inattendue (JSONDecodeError) : https://online.turfinfo.api.pmu.fr/rest/client/1/programme/28042026/R7/C1/rapports-definitifs — Expecting value: line 1 column 1 (char 0)
+18:28:51  ERROR     Erreur inattendue (JSONDecodeError) : https://online.turfinfo.api.pmu.fr/rest/client/1/programme/28042026/R7/C2/rapports-definitifs — Expecting value: line 1 column 1 (char 0)
+18:28:52  ERROR     Erreur inattendue (JSONDecodeError) : https://online.turfinfo.api.pmu.fr/rest/client/1/programme/28042026/R7/C3/rapports-definitifs — Expecting value: line 1 column 1 (char 0)
+18:28:54  ERROR     Erreur inattendue (JSONDecodeError) : https://online.turfinfo.api.pmu.fr/rest/client/1/programme/28042026/R7/C4/rapports-definitifs — Expecting value: line 1 column 1 (char 0)
+18:28:55  ERROR     Erreur inattendue (JSONDecodeError) : https://online.turfinfo.api.pmu.fr/rest/client/1/programme/28042026/R7/C5/rapports-definitifs — Expecting value: line 1 column 1 (char 0)
+18:28:55  ERROR     Erreur inattendue (JSONDecodeError) : https://online.turfinfo.api.pmu.fr/rest/client/1/programme/26042026/R7/C7/rapports-definitifs — Expecting value: line 1 column 1 (char 0)
+18:28:56  ERROR     Erreur inattendue (JSONDecodeError) : https://online.turfinfo.api.pmu.fr/rest/client/1/programme/28042026/R7/C6/rapports-definitifs — Expecting value: line 1 column 1 (char 0)
+18:28:56  INFO      Extraction PMU : 27/04/2026
+18:28:57  ERROR     Erreur inattendue (JSONDecodeError) : https://online.turfinfo.api.pmu.fr/rest/client/1/programme/26042026/R7/C8/rapports-definitifs — Expecting value: line 1 column 1 (char 0)
+18:28:58  ERROR     Erreur inattendue (JSONDecodeError) : https://online.turfinfo.api.pmu.fr/rest/client/1/programme/26042026/R7/C9/rapports-definitifs — Expecting value: line 1 column 1 (char 0)
+18:28:59  ERROR     Erreur inattendue (JSONDecodeError) : https://online.turfinfo.api.pmu.fr/rest/client/1/programme/26042026/R7/C10/rapports-definitifs — Expecting value: line 1 column 1 (char 0)
+18:29:01  ERROR     Erreur inattendue (JSONDecodeError) : https://online.turfinfo.api.pmu.fr/rest/client/1/programme/26042026/R7/C11/rapports-definitifs — Expecting value: line 1 column 1 (char 0)
+18:29:02  ERROR     Erreur inattendue (JSONDecodeError) : https://online.turfinfo.api.pmu.fr/rest/client/1/programme/26042026/R7/C12/rapports-definitifs — Expecting value: line 1 column 1 (char 0)
+18:29:09  ERROR     Erreur inattendue (JSONDecodeError) : https://online.turfinfo.api.pmu.fr/rest/client/1/programme/26042026/R9/C5/rapports-definitifs — Expecting value: line 1 column 1 (char 0)
+18:29:10  ERROR     Erreur inattendue (JSONDecodeError) : https://online.turfinfo.api.pmu.fr/rest/client/1/programme/26042026/R9/C6/rapports-definitifs — Expecting value: line 1 column 1 (char 0)
+18:29:12  ERROR     Erreur inattendue (JSONDecodeError) : https://online.turfinfo.api.pmu.fr/rest/client/1/programme/26042026/R9/C7/rapports-definitifs — Expecting value: line 1 column 1 (char 0)
+18:29:13  ERROR     Erreur inattendue (JSONDecodeError) : https://online.turfinfo.api.pmu.fr/rest/client/1/programme/26042026/R9/C8/rapports-definitifs — Expecting value: line 1 column 1 (char 0)
+18:29:14  ERROR     Erreur inattendue (JSONDecodeError) : https://online.turfinfo.api.pmu.fr/rest/client/1/programme/26042026/R9/C9/rapports-definitifs — Expecting value: line 1 column 1 (char 0)
+18:29:44  ERROR     Erreur inattendue (JSONDecodeError) : https://online.turfinfo.api.pmu.fr/rest/client/1/programme/27042026/R5/C4/rapports-definitifs — Expecting value: line 1 column 1 (char 0)
+18:29:45  ERROR     Erreur inattendue (JSONDecodeError) : https://online.turfinfo.api.pmu.fr/rest/client/1/programme/27042026/R5/C5/rapports-definitifs — Expecting value: line 1 column 1 (char 0)
+18:29:46  ERROR     Erreur inattendue (JSONDecodeError) : https://online.turfinfo.api.pmu.fr/rest/client/1/programme/27042026/R5/C6/rapports-definitifs — Expecting value: line 1 column 1 (char 0)
+18:29:47  ERROR     Erreur inattendue (JSONDecodeError) : https://online.turfinfo.api.pmu.fr/rest/client/1/programme/27042026/R5/C7/rapports-definitifs — Expecting value: line 1 column 1 (char 0)
+18:29:49  ERROR     Erreur inattendue (JSONDecodeError) : https://online.turfinfo.api.pmu.fr/rest/client/1/programme/27042026/R5/C8/rapports-definitifs — Expecting value: line 1 column 1 (char 0)
+18:29:50  ERROR     Erreur inattendue (JSONDecodeError) : https://online.turfinfo.api.pmu.fr/rest/client/1/programme/27042026/R6/C1/rapports-definitifs — Expecting value: line 1 column 1 (char 0)
+18:29:51  ERROR     Erreur inattendue (JSONDecodeError) : https://online.turfinfo.api.pmu.fr/rest/client/1/programme/27042026/R6/C2/rapports-definitifs — Expecting value: line 1 column 1 (char 0)
+18:29:53  ERROR     Erreur inattendue (JSONDecodeError) : https://online.turfinfo.api.pmu.fr/rest/client/1/programme/27042026/R6/C3/rapports-definitifs — Expecting value: line 1 column 1 (char 0)
+18:29:54  ERROR     Erreur inattendue (JSONDecodeError) : https://online.turfinfo.api.pmu.fr/rest/client/1/programme/27042026/R6/C4/rapports-definitifs — Expecting value: line 1 column 1 (char 0)
+18:29:58  INFO      Extraction PMU : 25/04/2026
+18:30:05  INFO      Extraction PMU : 26/04/2026
+18:30:50  ERROR     Erreur inattendue (JSONDecodeError) : https://online.turfinfo.api.pmu.fr/rest/client/1/programme/25042026/R6/C5/rapports-definitifs — Expecting value: line 1 column 1 (char 0)
+18:30:51  ERROR     Erreur inattendue (JSONDecodeError) : https://online.turfinfo.api.pmu.fr/rest/client/1/programme/25042026/R6/C6/rapports-definitifs — Expecting value: line 1 column 1 (char 0)
+18:30:53  ERROR     Erreur inattendue (JSONDecodeError) : https://online.turfinfo.api.pmu.fr/rest/client/1/programme/25042026/R6/C7/rapports-definitifs — Expecting value: line 1 column 1 (char 0)
+18:30:54  ERROR     Erreur inattendue (JSONDecodeError) : https://online.turfinfo.api.pmu.fr/rest/client/1/programme/25042026/R6/C8/rapports-definitifs — Expecting value: line 1 column 1 (char 0)
+18:30:55  ERROR     Erreur inattendue (JSONDecodeError) : https://online.turfinfo.api.pmu.fr/rest/client/1/programme/25042026/R6/C9/rapports-definitifs — Expecting value: line 1 column 1 (char 0)
+18:30:57  ERROR     Erreur inattendue (JSONDecodeError) : https://online.turfinfo.api.pmu.fr/rest/client/1/programme/25042026/R6/C10/rapports-definitifs — Expecting value: line 1 column 1 (char 0)
+18:30:58  ERROR     Erreur inattendue (JSONDecodeError) : https://online.turfinfo.api.pmu.fr/rest/client/1/programme/25042026/R6/C11/rapports-definitifs — Expecting value: line 1 column 1 (char 0)
+18:30:59  ERROR     Erreur inattendue (JSONDecodeError) : https://online.turfinfo.api.pmu.fr/rest/client/1/programme/25042026/R7/C1/rapports-definitifs — Expecting value: line 1 column 1 (char 0)
+18:31:00  ERROR     Erreur inattendue (JSONDecodeError) : https://online.turfinfo.api.pmu.fr/rest/client/1/programme/25042026/R7/C2/rapports-definitifs — Expecting value: line 1 column 1 (char 0)
+18:31:01  ERROR     Erreur inattendue (JSONDecodeError) : https://online.turfinfo.api.pmu.fr/rest/client/1/programme/26042026/R7/C7/rapports-definitifs — Expecting value: line 1 column 1 (char 0)
+18:31:02  ERROR     Erreur inattendue (JSONDecodeError) : https://online.turfinfo.api.pmu.fr/rest/client/1/programme/25042026/R7/C3/rapports-definitifs — Expecting value: line 1 column 1 (char 0)
+18:31:02  ERROR     Erreur inattendue (JSONDecodeError) : https://online.turfinfo.api.pmu.fr/rest/client/1/programme/26042026/R7/C8/rapports-definitifs — Expecting value: line 1 column 1 (char 0)
+18:31:03  ERROR     Erreur inattendue (JSONDecodeError) : https://online.turfinfo.api.pmu.fr/rest/client/1/programme/25042026/R7/C4/rapports-definitifs — Expecting value: line 1 column 1 (char 0)
+18:31:04  ERROR     Erreur inattendue (JSONDecodeError) : https://online.turfinfo.api.pmu.fr/rest/client/1/programme/26042026/R7/C9/rapports-definitifs — Expecting value: line 1 column 1 (char 0)
+18:31:04  ERROR     Erreur inattendue (JSONDecodeError) : https://online.turfinfo.api.pmu.fr/rest/client/1/programme/25042026/R7/C5/rapports-definitifs — Expecting value: line 1 column 1 (char 0)
+18:31:05  ERROR     Erreur inattendue (JSONDecodeError) : https://online.turfinfo.api.pmu.fr/rest/client/1/programme/26042026/R7/C10/rapports-definitifs — Expecting value: line 1 column 1 (char 0)
+18:31:06  ERROR     Erreur inattendue (JSONDecodeError) : https://online.turfinfo.api.pmu.fr/rest/client/1/programme/25042026/R8/C4/rapports-definitifs — Expecting value: line 1 column 1 (char 0)
+18:31:06  ERROR     Erreur inattendue (JSONDecodeError) : https://online.turfinfo.api.pmu.fr/rest/client/1/programme/26042026/R7/C11/rapports-definitifs — Expecting value: line 1 column 1 (char 0)
+18:31:08  ERROR     Erreur inattendue (JSONDecodeError) : https://online.turfinfo.api.pmu.fr/rest/client/1/programme/26042026/R7/C12/rapports-definitifs — Expecting value: line 1 column 1 (char 0)
+18:31:14  ERROR     Erreur inattendue (JSONDecodeError) : https://online.turfinfo.api.pmu.fr/rest/client/1/programme/26042026/R9/C5/rapports-definitifs — Expecting value: line 1 column 1 (char 0)
+18:31:15  ERROR     Erreur inattendue (JSONDecodeError) : https://online.turfinfo.api.pmu.fr/rest/client/1/programme/26042026/R9/C6/rapports-definitifs — Expecting value: line 1 column 1 (char 0)
+18:31:17  ERROR     Erreur inattendue (JSONDecodeError) : https://online.turfinfo.api.pmu.fr/rest/client/1/programme/26042026/R9/C7/rapports-definitifs — Expecting value: line 1 column 1 (char 0)
+18:31:18  ERROR     Erreur inattendue (JSONDecodeError) : https://online.turfinfo.api.pmu.fr/rest/client/1/programme/26042026/R9/C8/rapports-definitifs — Expecting value: line 1 column 1 (char 0)
+18:31:19  ERROR     Erreur inattendue (JSONDecodeError) : https://online.turfinfo.api.pmu.fr/rest/client/1/programme/26042026/R9/C9/rapports-definitifs — Expecting value: line 1 column 1 (char 0)
+18:31:27  INFO      PMU — 7 jours, 70 réunions, 441 courses, 441 entrées
+18:31:27  INFO      [2/2] Wikipedia — scraping des hippodromes de France
+18:31:27  INFO      Scraping Wikipedia : https://fr.wikipedia.org/wiki/Liste_des_hippodromes_de_France
+18:31:27  ERROR     Erreur scraping Wikipedia (HTTPError) : 404 Client Error: Not Found for url: https://fr.wikipedia.org/wiki/Liste_des_hippodromes_de_France
+18:31:27  ERROR     Scraping Wikipedia échoué — données hippodromes non disponibles
+18:31:27  INFO      
+18:31:27  INFO      ─── PHASE 2 : TRANSFORMATION ───────────────────────────────
+18:31:27  INFO      Normalisation et structuration des données PMU
+18:32:00  INFO      Extraction PMU : 25/04/2026
+18:32:48  ERROR     Erreur inattendue (JSONDecodeError) : https://online.turfinfo.api.pmu.fr/rest/client/1/programme/25042026/R6/C5/rapports-definitifs — Expecting value: line 1 column 1 (char 0)
+18:32:50  ERROR     Erreur inattendue (JSONDecodeError) : https://online.turfinfo.api.pmu.fr/rest/client/1/programme/25042026/R6/C6/rapports-definitifs — Expecting value: line 1 column 1 (char 0)
+18:32:51  ERROR     Erreur inattendue (JSONDecodeError) : https://online.turfinfo.api.pmu.fr/rest/client/1/programme/25042026/R6/C7/rapports-definitifs — Expecting value: line 1 column 1 (char 0)
+18:32:52  ERROR     Erreur inattendue (JSONDecodeError) : https://online.turfinfo.api.pmu.fr/rest/client/1/programme/25042026/R6/C8/rapports-definitifs — Expecting value: line 1 column 1 (char 0)
+18:32:53  ERROR     Erreur inattendue (JSONDecodeError) : https://online.turfinfo.api.pmu.fr/rest/client/1/programme/25042026/R6/C9/rapports-definitifs — Expecting value: line 1 column 1 (char 0)
+18:32:55  ERROR     Erreur inattendue (JSONDecodeError) : https://online.turfinfo.api.pmu.fr/rest/client/1/programme/25042026/R6/C10/rapports-definitifs — Expecting value: line 1 column 1 (char 0)
+18:32:56  ERROR     Erreur inattendue (JSONDecodeError) : https://online.turfinfo.api.pmu.fr/rest/client/1/programme/25042026/R6/C11/rapports-definitifs — Expecting value: line 1 column 1 (char 0)
+18:32:57  ERROR     Erreur inattendue (JSONDecodeError) : https://online.turfinfo.api.pmu.fr/rest/client/1/programme/25042026/R7/C1/rapports-definitifs — Expecting value: line 1 column 1 (char 0)
+18:32:59  ERROR     Erreur inattendue (JSONDecodeError) : https://online.turfinfo.api.pmu.fr/rest/client/1/programme/25042026/R7/C2/rapports-definitifs — Expecting value: line 1 column 1 (char 0)
+18:33:00  ERROR     Erreur inattendue (JSONDecodeError) : https://online.turfinfo.api.pmu.fr/rest/client/1/programme/25042026/R7/C3/rapports-definitifs — Expecting value: line 1 column 1 (char 0)
+18:33:01  ERROR     Erreur inattendue (JSONDecodeError) : https://online.turfinfo.api.pmu.fr/rest/client/1/programme/25042026/R7/C4/rapports-definitifs — Expecting value: line 1 column 1 (char 0)
+18:33:02  ERROR     Erreur inattendue (JSONDecodeError) : https://online.turfinfo.api.pmu.fr/rest/client/1/programme/25042026/R7/C5/rapports-definitifs — Expecting value: line 1 column 1 (char 0)
+18:33:04  ERROR     Erreur inattendue (JSONDecodeError) : https://online.turfinfo.api.pmu.fr/rest/client/1/programme/25042026/R8/C4/rapports-definitifs — Expecting value: line 1 column 1 (char 0)
+18:33:25  INFO      PMU — 7 jours, 70 réunions, 441 courses, 441 entrées
+18:33:25  INFO      [2/2] Wikipedia — scraping des hippodromes de France
+18:33:25  INFO      Scraping Wikipedia : https://fr.wikipedia.org/wiki/Liste_des_hippodromes_de_France
+18:33:25  ERROR     Erreur scraping Wikipedia (HTTPError) : 404 Client Error: Not Found for url: https://fr.wikipedia.org/wiki/Liste_des_hippodromes_de_France
+18:33:25  ERROR     Scraping Wikipedia échoué — données hippodromes non disponibles
+18:33:25  INFO      
+18:33:25  INFO      ─── PHASE 2 : TRANSFORMATION ───────────────────────────────
+18:33:25  INFO      Normalisation et structuration des données PMU
+18:39:22  INFO      ============================================================
+18:39:22  INFO        Pipeline ETL — Statistiques de courses hippiques PMU
+18:39:22  INFO        Auteurs : Alexis DULAC, Amaury MALISOVA — EPSI B3
+18:39:22  INFO      ============================================================
+18:39:22  INFO      
+18:39:22  INFO      ─── PHASE 1 : EXTRACTION ───────────────────────────────────
+18:39:22  INFO      [1/2] API PMU  — récupération des 3 derniers jours
+18:39:22  INFO      Extraction PMU : 01/05/2026
+18:40:12  INFO      Extraction PMU : 30/04/2026
+18:41:15  INFO      Extraction PMU : 29/04/2026
+18:42:45  INFO      PMU — 3 jours, 30 réunions, 195 courses, 195 entrées
+18:42:45  INFO      [2/2] Wikipedia — scraping des hippodromes de France
+18:42:45  INFO      Scraping Wikipedia : https://fr.wikipedia.org/wiki/Liste_des_hippodromes_de_France
+18:42:45  WARNING   HTTP 404 sur : https://fr.wikipedia.org/wiki/Liste_des_hippodromes_de_France
+18:42:45  WARNING   URL Wikipedia indisponible, essai suivant…
+18:42:45  INFO      Scraping Wikipedia : https://fr.wikipedia.org/wiki/Hippodrome_en_France
+18:42:45  WARNING   HTTP 404 sur : https://fr.wikipedia.org/wiki/Hippodrome_en_France
+18:42:45  WARNING   URL Wikipedia indisponible, essai suivant…
+18:42:45  INFO      Scraping Wikipedia : https://fr.wikipedia.org/wiki/Liste_des_hippodromes_fran%C3%A7ais
+18:42:46  WARNING   HTTP 404 sur : https://fr.wikipedia.org/wiki/Liste_des_hippodromes_fran%C3%A7ais
+18:42:46  WARNING   URL Wikipedia indisponible, essai suivant…
+18:42:46  ERROR     Scraping Wikipedia échoué — données hippodromes non disponibles
+18:42:46  INFO      
+18:42:46  INFO      ─── PHASE 2 : TRANSFORMATION ───────────────────────────────
+18:42:46  INFO      Normalisation et structuration des données PMU
+18:42:46  INFO      Transformation PMU — 27 hippodromes, 30 réunions, 195 courses, 2225 chevaux, 2225 participations
+18:42:46  INFO      Normalisation des hippodromes Wikipedia
+18:42:46  INFO      Transformation Wikipedia — 0 hippodromes normalisés
+18:42:46  INFO      Résultat : 27 hippodromes PMU, 0 hippodromes Wikipedia
+18:42:46  INFO      
+18:42:46  INFO      ─── PHASE 3 : CHARGEMENT SQLite ────────────────────────────
+18:42:46  INFO      Base de données : /Users/alexisdulac/Documents/EPSI/B3/Atelier_Collecte_de_Donnees/database/horse_racing.db
+18:42:46  INFO      Schéma de base de données initialisé
+18:42:46  INFO      Tracks chargés : 27
+18:42:46  INFO      Réunions chargées : 30
+18:42:46  INFO      Courses chargées : 195
+18:42:46  INFO      Chevaux chargés : 2225
+18:42:46  INFO      Jockeys/Drivers chargés : 904
+18:42:46  INFO      Entraîneurs chargés : 1024
+18:42:46  INFO      Propriétaires chargés : 1729
+18:42:46  INFO      Participations chargées : 2225
+18:42:46  INFO      Hippodromes Wikipedia chargés : 0
+18:42:46  INFO      
+18:42:46  INFO      ─── RÉSUMÉ DU CHARGEMENT ───────────────────────────────────
+18:42:46  INFO        Table                  Enregistrements
+18:42:46  INFO        ----------------------------------------
+18:42:46  INFO        tracks                              27
+18:42:46  INFO        meetings                            30
+18:42:46  INFO        races                              195
+18:42:46  INFO        horses                           2,225
+18:42:46  INFO        jockeys                            904
+18:42:46  INFO        trainers                         1,024
+18:42:46  INFO        owners                           1,729
+18:42:46  INFO        participations                   2,225
+18:42:46  INFO        hippodromes_wiki                     0
+18:42:46  INFO      
+18:42:46  INFO      Pipeline terminé avec succès en 203.6 secondes.
+18:42:46  INFO      ============================================================
+18:44:38  INFO      ============================================================
+18:44:38  INFO        Pipeline ETL — Statistiques de courses hippiques PMU
+18:44:38  INFO        Auteurs : Alexis DULAC, Amaury MALISOVA — EPSI B3
+18:44:38  INFO      ============================================================
+18:44:38  INFO      
+18:44:38  INFO      ─── PHASE 1 : EXTRACTION ───────────────────────────────────
+18:44:38  INFO      [1/2] API PMU  — récupération des 7 derniers jours
+18:44:38  INFO      Extraction PMU : 01/05/2026
+18:45:28  INFO      Extraction PMU : 30/04/2026
+18:46:30  INFO      Extraction PMU : 29/04/2026
+18:48:01  INFO      Extraction PMU : 28/04/2026
+18:49:04  INFO      Extraction PMU : 27/04/2026
+18:50:13  INFO      Extraction PMU : 26/04/2026
+18:52:10  INFO      Extraction PMU : 25/04/2026
+18:53:38  INFO      PMU — 7 jours, 70 réunions, 441 courses, 441 entrées
+18:53:38  INFO      [2/2] API Overpass (OpenStreetMap) — hippodromes géolocalisés de France
+18:53:38  INFO      Extraction OSM (Overpass API) — hippodromes de France
+18:53:38  ERROR     Erreur Overpass (HTTPError) : 406 Client Error: Not Acceptable for url: https://overpass-api.de/api/interpreter
+18:53:38  INFO      
+18:53:38  INFO      ─── PHASE 2 : TRANSFORMATION ───────────────────────────────
+18:53:38  INFO      Normalisation et structuration des données PMU
+18:53:38  INFO      Transformation PMU — 51 hippodromes, 70 réunions, 441 courses, 5033 chevaux, 5059 participations
+18:53:38  INFO      Normalisation des hippodromes OpenStreetMap
+18:53:38  INFO      Transformation OSM — 0 hippodromes géolocalisés
+18:53:38  INFO      Résultat : 51 hippodromes PMU, 0 hippodromes OSM géolocalisés
+18:53:38  INFO      
+18:53:38  INFO      ─── PHASE 3 : CHARGEMENT SQLite ────────────────────────────
+18:53:38  INFO      Base de données : /Users/alexisdulac/Documents/EPSI/B3/Atelier_Collecte_de_Donnees/database/horse_racing.db
+18:53:38  INFO      Schéma de base de données initialisé
+18:53:38  INFO      Tracks chargés : 51
+18:53:38  INFO      Réunions chargées : 70
+18:53:38  INFO      Courses chargées : 441
+18:53:38  INFO      Chevaux chargés : 5033
+18:53:38  INFO      Jockeys/Drivers chargés : 1572
+18:53:38  INFO      Entraîneurs chargés : 1825
+18:53:38  INFO      Propriétaires chargés : 3575
+18:53:38  INFO      Participations chargées : 5059
+18:53:38  INFO      Hippodromes OpenStreetMap chargés : 0
+18:53:38  INFO      
+18:53:38  INFO      ─── RÉSUMÉ DU CHARGEMENT ───────────────────────────────────
+18:53:38  INFO        Table                  Enregistrements
+18:53:38  INFO        ----------------------------------------
+18:53:38  INFO        tracks                              51
+18:53:38  INFO        meetings                            70
+18:53:38  INFO        races                              441
+18:53:38  INFO        horses                           5,033
+18:53:38  INFO        jockeys                          1,572
+18:53:38  INFO        trainers                         1,825
+18:53:38  INFO        owners                           3,575
+18:53:38  INFO        participations                   5,059
+18:53:38  INFO        hippodromes_osm                      0
+18:53:38  INFO      
+18:53:38  INFO      Pipeline terminé avec succès en 539.7 secondes.
+18:53:38  INFO      ============================================================
+19:34:24  INFO      ============================================================
+19:34:24  INFO        Pipeline ETL — Statistiques de courses hippiques PMU
+19:34:24  INFO        Auteurs : Alexis DULAC, Amaury MALISOVA — EPSI B3
+19:34:24  INFO      ============================================================
+19:34:24  INFO      
+19:34:24  INFO      ─── PHASE 1 : EXTRACTION ───────────────────────────────────
+19:34:24  INFO      [1/2] API PMU  — récupération des 7 derniers jours
+19:34:24  INFO      Extraction PMU : 01/05/2026
+19:35:13  INFO      Extraction PMU : 30/04/2026
+19:36:16  INFO      Extraction PMU : 29/04/2026
+19:37:45  INFO      Extraction PMU : 28/04/2026
+19:38:48  INFO      Extraction PMU : 27/04/2026
+19:39:54  INFO      Extraction PMU : 26/04/2026
+19:54:14  INFO      Extraction PMU : 25/04/2026
+19:55:43  INFO      PMU — 7 jours, 70 réunions, 441 courses, 441 entrées
+19:55:43  INFO      [2/2] API Overpass (OpenStreetMap) — hippodromes géolocalisés de France
+19:55:43  INFO      Extraction OSM (Overpass API) — hippodromes de France
+19:55:57  INFO      Overpass API — 1648 éléments OSM reçus
+19:55:57  INFO      
+19:55:57  INFO      ─── PHASE 2 : TRANSFORMATION ───────────────────────────────
+19:55:57  INFO      Normalisation et structuration des données PMU
+19:55:57  INFO      Transformation PMU — 51 hippodromes, 70 réunions, 441 courses, 5033 chevaux, 5059 participations
+19:55:57  INFO      Normalisation des hippodromes OpenStreetMap
+19:55:57  INFO      Transformation OSM — 308 hippodromes géolocalisés
+19:55:57  INFO      Résultat : 51 hippodromes PMU, 308 hippodromes OSM géolocalisés
+19:55:57  INFO      
+19:55:57  INFO      ─── PHASE 3 : CHARGEMENT SQLite ────────────────────────────
+19:55:57  INFO      Base de données : /Users/alexisdulac/Documents/EPSI/B3/Atelier_Collecte_de_Donnees/database/horse_racing.db
+19:55:57  INFO      Schéma de base de données initialisé
+19:55:57  INFO      Tracks chargés : 51
+19:55:57  INFO      Réunions chargées : 70
+19:55:57  INFO      Courses chargées : 441
+19:55:57  INFO      Chevaux chargés : 5033
+19:55:57  INFO      Jockeys/Drivers chargés : 1572
+19:55:57  INFO      Entraîneurs chargés : 1825
+19:55:57  INFO      Propriétaires chargés : 3575
+19:55:57  INFO      Participations chargées : 5059
+19:55:57  INFO      Hippodromes OpenStreetMap chargés : 308
+19:55:57  INFO      
+19:55:57  INFO      ─── RÉSUMÉ DU CHARGEMENT ───────────────────────────────────
+19:55:57  INFO        Table                  Enregistrements
+19:55:57  INFO        ----------------------------------------
+19:55:57  INFO        tracks                              51
+19:55:57  INFO        meetings                            70
+19:55:57  INFO        races                              441
+19:55:57  INFO        horses                           5,033
+19:55:57  INFO        jockeys                          1,572
+19:55:57  INFO        trainers                         1,825
+19:55:57  INFO        owners                           3,575
+19:55:57  INFO        participations                   5,059
+19:55:57  INFO        hippodromes_osm                    308
+19:55:57  INFO      
+19:55:57  INFO      Pipeline terminé avec succès en 1293.4 secondes.
+19:55:57  INFO      ============================================================
+20:00:06  INFO      ============================================================
+20:00:06  INFO        Pipeline ETL — Statistiques de courses hippiques PMU
+20:00:06  INFO        Auteurs : Alexis DULAC, Amaury MALISOVA — EPSI B3
+20:00:06  INFO      ============================================================
+20:00:06  INFO      
+20:00:06  INFO      ─── PHASE 1 : EXTRACTION ───────────────────────────────────
+20:00:06  INFO      [1/2] API PMU  — récupération des 7 derniers jours
+20:00:06  INFO      Extraction PMU : 01/05/2026
+20:00:15  INFO      ============================================================
+20:00:15  INFO        Pipeline ETL — Statistiques de courses hippiques PMU
+20:00:15  INFO        Auteurs : Alexis DULAC, Amaury MALISOVA — EPSI B3
+20:00:15  INFO      ============================================================
+20:00:15  INFO      
+20:00:15  INFO      ─── PHASE 1 : EXTRACTION ───────────────────────────────────
+20:00:15  INFO      [1/2] API PMU  — récupération des 1 derniers jours
+20:00:15  INFO      Extraction PMU : 01/05/2026
+20:01:05  INFO      PMU — 1 jours, 13 réunions, 79 courses, 79 entrées
+20:01:05  INFO      [2/2] API Overpass (OpenStreetMap) — hippodromes géolocalisés de France
+20:01:05  INFO      Extraction OSM (Overpass API) — hippodromes de France
+20:01:15  INFO      Overpass API — 1648 éléments OSM reçus
+20:01:15  INFO      
+20:01:15  INFO      ─── PHASE 2 : TRANSFORMATION ───────────────────────────────
+20:01:15  INFO      Normalisation et structuration des données PMU
+20:01:15  INFO      Transformation PMU — 13 hippodromes, 13 réunions, 79 courses, 917 chevaux, 917 participations
+20:01:15  INFO      Normalisation des hippodromes OpenStreetMap
+20:01:15  INFO      Transformation OSM — 308 hippodromes géolocalisés
+20:01:15  INFO      Résultat : 13 hippodromes PMU, 308 hippodromes OSM géolocalisés
+20:01:15  INFO      
+20:01:15  INFO      ─── PHASE 3 : CHARGEMENT SQLite ────────────────────────────
+20:01:15  INFO      Base de données : /Users/alexisdulac/Documents/EPSI/B3/Atelier_Collecte_de_Donnees/database/horse_racing.db
+20:01:15  INFO      Schéma de base de données initialisé
+20:01:15  INFO      Tracks chargés : 13
+20:01:15  INFO      Réunions chargées : 13
+20:01:15  INFO      Courses chargées : 79
+20:01:15  INFO      Chevaux chargés : 917
+20:01:15  INFO      Jockeys/Drivers chargés : 488
+20:01:15  INFO      Entraîneurs chargés : 508
+20:01:15  INFO      Propriétaires chargés : 731
+20:01:15  INFO      Participations chargées : 917
+20:01:15  INFO      Hippodromes OpenStreetMap chargés : 308
+20:01:15  INFO      
+20:01:15  INFO      ─── RÉSUMÉ DU CHARGEMENT ───────────────────────────────────
+20:01:15  INFO        Table                  Enregistrements
+20:01:15  INFO        ----------------------------------------
+20:01:15  INFO        tracks                              51
+20:01:15  INFO        meetings                            70
+20:01:15  INFO        races                              441
+20:01:15  INFO        horses                           5,033
+20:01:15  INFO        jockeys                          1,572
+20:01:15  INFO        trainers                         1,825
+20:01:15  INFO        owners                           3,575
+20:01:15  INFO        participations                   5,059
+20:01:15  INFO        hippodromes_osm                    308
+20:01:15  INFO      
+20:01:15  INFO      Pipeline terminé avec succès en 60.1 secondes.
+20:01:15  INFO      ============================================================
